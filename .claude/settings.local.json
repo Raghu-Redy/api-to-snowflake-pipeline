@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\ADMIN\\\\OneDrive\\\\Desktop\\\\de_ track sheet\\\\api-to-snowflake\" -Force | Where-Object { !$_.PSIsContainer } | Select-Object Name)",
+      "Bash(venv/Scripts/pip install *)",
+      "Bash(venv/Scripts/python fetch_jobs_api.py)"
+    ]
+  }
+}
